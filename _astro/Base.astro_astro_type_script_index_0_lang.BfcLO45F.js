@@ -1,0 +1,1 @@
+import"./motion.D8U8MfA0.js";var e=document.querySelector(`.menu`);e.addEventListener(`click`,t=>{t.target.closest(`a`)&&(e.open=!1)}),document.addEventListener(`click`,t=>{e.contains(t.target)||(e.open=!1)}),document.addEventListener(`keydown`,t=>{t.key===`Escape`&&e.open&&(e.open=!1,e.querySelector(`summary`).focus())});
