@@ -1,7 +1,8 @@
 # Wealfinn
 > Plain guides and free calculators for budgeting, saving, clearing debt and starting to invest. Every figure is worked out on the page so you can check it.
-General education, not financial advice. Examples use plain numbers without a currency.
+Published by Duke. General education, not financial advice. For readers in any country; guides about one country say so.
 ## Articles
+- [Flat rate or reducing rate: what your loan really costs](https://wealfinn.com/articles/flat-rate-or-reducing-rate-loans/): A loan at 10% flat can cost about the same as one at 18%. See why, and how to check any loan offer before you sign.
 - [bKash, Nagad, Rocket, Upay and Google Pay compared](https://wealfinn.com/articles/bkash-nagad-rocket-upay-google-pay/): What each one charges to cash out and send money, what changed after December's bank shutdown, and what Google Pay can and can't do in Bangladesh.
 - [How to make a budget that lasts](https://wealfinn.com/articles/make-a-budget-that-lasts/): Start with what you really spend, not what you wish you spent. Then change one or two things.
 - [How big should an emergency fund be?](https://wealfinn.com/articles/how-big-should-an-emergency-fund-be/): The usual answer is three to six months of essential costs. Here is how to work out your own figure and reach it in stages.
