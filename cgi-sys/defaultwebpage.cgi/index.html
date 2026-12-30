@@ -2,11 +2,32 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <!-- The old hosting placeholder forwarded visitors here, and some browsers remember it. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Wealfinn</title>
-    <meta http-equiv="refresh" content="0;url=/" />
     <meta name="robots" content="noindex" />
     <link rel="canonical" href="https://wealfinn.com/" />
+    <!--
+      The old hosting placeholder at "/" forwarded visitors here, and browsers may keep that
+      old "/" for weeks. Linking straight back to "/" would show the saved copy and loop.
+      So: download a fresh "/" (which replaces the saved copy), then go there. If we have
+      already been here in this tab, use /index.html, which was never saved.
+    -->
+    <script>
+      (function () {
+        var again = false;
+        try {
+          again = sessionStorage.getItem('forwarded') === '1';
+          sessionStorage.setItem('forwarded', '1');
+        } catch (e) {}
+        function home() { location.replace('/index.html'); }
+        if (again || !window.fetch) return home();
+        fetch('/', { cache: 'reload' })
+          .then(function (r) { return r.ok ? r.text() : Promise.reject(); })
+          .then(function () { location.replace('/'); })
+          .catch(home);
+      })();
+    </script>
+    <noscript><meta http-equiv="refresh" content="0;url=/index.html" /></noscript>
   </head>
-  <body><p><a href="/">Go to the Wealfinn homepage</a></p></body>
+  <body><p><a href="/index.html">Go to the Wealfinn homepage</a></p></body>
 </html>
