@@ -1,0 +1,17 @@
+# Wealfinn
+> Plain guides and free calculators for budgeting, saving, clearing debt and starting to invest. Every figure is worked out on the page so you can check it.
+General education, not financial advice. Examples use plain numbers without a currency.
+## Articles
+- [How to make a budget that lasts](https://wealfinn.com/articles/make-a-budget-that-lasts/): Start with what you really spend, not what you wish you spent. Then change one or two things.
+- [How big should an emergency fund be?](https://wealfinn.com/articles/how-big-should-an-emergency-fund-be/): The usual answer is three to six months of essential costs. Here is how to work out your own figure and reach it in stages.
+- [Which debt should you pay off first?](https://wealfinn.com/articles/which-debt-to-pay-off-first/): Paying the highest interest rate first costs least. Paying the smallest balance first can be easier to stick to. We run both.
+- [Compound interest, one year at a time](https://wealfinn.com/articles/compound-interest-explained/): Growth on top of growth starts slowly and then stops being slow. See why time matters more than most people expect.
+- [What inflation does to your savings](https://wealfinn.com/articles/what-inflation-does-to-savings/): Your balance can go up while what it buys goes down. One small sum tells you which is happening.
+- [Shares, bonds and funds: what you actually own](https://wealfinn.com/articles/shares-bonds-and-funds/): Before you invest, know what you're buying, how it can lose money and what the fees will cost you.
+## Calculators
+- [Compound savings calculator](https://wealfinn.com/calculators/savings/): See what a monthly amount grows to, and how much of it is growth.
+- [Emergency fund calculator](https://wealfinn.com/calculators/emergency-fund/): Turn your essential costs into a target, and see when you could reach it.
+- [Debt payoff calculator](https://wealfinn.com/calculators/debt-payoff/): Compare paying the highest rate first with paying the smallest balance first.
+- [DPS calculator](https://wealfinn.com/calculators/dps/): Estimate what a Deposit Pension Scheme pays at maturity, after tax on the interest.
+## About
+- [About Wealfinn](https://wealfinn.com/about/): how the guides and calculators are made
