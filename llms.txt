@@ -8,6 +8,7 @@ General education, not financial advice. Examples use plain numbers without a cu
 - [Compound interest, one year at a time](https://wealfinn.com/articles/compound-interest-explained/): Growth on top of growth starts slowly and then stops being slow. See why time matters more than most people expect.
 - [What inflation does to your savings](https://wealfinn.com/articles/what-inflation-does-to-savings/): Your balance can go up while what it buys goes down. One small sum tells you which is happening.
 - [Shares, bonds and funds: what you actually own](https://wealfinn.com/articles/shares-bonds-and-funds/): Before you invest, know what you're buying, how it can lose money and what the fees will cost you.
+- [DPS or FDR: which suits you?](https://wealfinn.com/articles/dps-or-fdr/): One takes a little each month and the other takes a lump sum. See what each pays on the same 300,000 taka, what gets deducted and how to choose.
 ## Calculators
 - [Compound savings calculator](https://wealfinn.com/calculators/savings/): See what a monthly amount grows to, and how much of it is growth.
 - [Emergency fund calculator](https://wealfinn.com/calculators/emergency-fund/): Turn your essential costs into a target, and see when you could reach it.
